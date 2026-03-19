@@ -1,0 +1,21 @@
+messages:
+  main-title: "Fly Menu"
+  main-content: "Toggle your flight mode"
+
+  enable-button: "Enable Fly"
+  disable-button: "Disable Fly"
+  close-button: "Close"
+
+  confirm-title: "Confirm Action"
+  confirm-enable: "Are you sure you want to enable fly?"
+  confirm-disable: "Are you sure you want to disable fly?"
+
+  confirm-button: "Confirm"
+  cancel-button: "Cancel"
+
+  no-permission: "§cYou don't have permission to fly!"
+  fly-enabled: "§aFly enabled!"
+  fly-disabled: "§cFly disabled!"
+
+settings:
+  require-permission: true
